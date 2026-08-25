@@ -81,4 +81,4 @@ python main.py
 ---
 
 ## Duration
-2025 -- Present | Solo Developer | Business Analyst Portfolio Project
+2025 -- Feb2026 | Developer | Business Analyst Project
